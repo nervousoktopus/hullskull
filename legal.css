@@ -1,0 +1,39 @@
+/* Shared look for the privacy, account deletion and 404 pages: same colours and font (Outfit) as index.html and the sign-up form. */
+:root{color-scheme:light;--parch:#efe6d2;--card:#f7f0e1;--ink:#2b1e12;--mut:#6a5741;--rust:#b4541a;--navy:#17293b;--deep:#0e1a26;--cream:#f6ead2;--cmut:#b9c3cc;--line:#2b1e1222}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--parch);color:var(--ink);font:17px/1.65 Outfit,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--rust)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em}.btn,.brand{font-weight:600}
+header.top{background:var(--navy);padding:14px max(5vw,16px)}
+header.top a.brand{display:inline-flex;align-items:center;gap:10px;color:var(--cream);text-decoration:none;font-size:20px;font-weight:700}
+header.top img{width:36px;height:36px}
+main{max-width:760px;margin:auto;padding:clamp(28px,5vw,56px) max(5vw,16px) 56px}
+h1{font-size:clamp(34px,7vw,54px);line-height:1.04;margin:0 0 10px;color:var(--ink)}
+h2{font-size:clamp(24px,5vw,30px);line-height:1.1;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+h3{font-size:20px;line-height:1.15;margin:22px 0 6px}
+p,ul,ol{margin:0 0 14px}
+ul,ol{padding-left:22px}
+li{margin-bottom:6px}
+li::marker{color:var(--rust)}
+.meta{color:var(--mut);font-size:15px}
+.lede{font-size:18px}
+.box{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--rust);border-radius:12px;padding:16px 18px;margin:18px 0}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+.toc{columns:2 220px;column-gap:24px;font-size:15px}
+.toc li{break-inside:avoid}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 18px}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--rust);font-weight:600}
+@media(max-width:560px){table,thead,tbody,tr,th,td{display:block}thead{display:none}tr{border-bottom:1px solid var(--line);padding:8px 0}td{border:0;padding:3px 0}td:first-child{font-weight:600;color:var(--ink)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 26px;border-radius:999px;font-size:18px;text-decoration:none;color:#fff6ea;background:var(--rust)}
+.btn:hover{background:#c9611f}
+code{font:15px/1.4 ui-monospace,Menlo,Consolas,monospace;background:#2b1e1210;padding:1px 6px;border-radius:5px;overflow-wrap:anywhere}
+/* Text still to be filled in before going live. Find {{ in the files. */
+mark.todo{background:#ffd84a;color:#2a1405;padding:0 4px;border-radius:4px;font-weight:600}
+footer{background:var(--deep);font-size:15px;color:var(--cmut);padding:24px max(5vw,16px)}
+footer .wrap{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:20px}
+footer a{color:var(--cmut);text-decoration:none}footer a:hover{color:var(--cream)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
